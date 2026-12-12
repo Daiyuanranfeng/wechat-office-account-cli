@@ -96,7 +96,7 @@ source <(weoa-cli completion bash)
 如果已安装并加载 `bash-completion`，可将脚本保存到用户补全目录，供新 Bash 会话自动加载。
 
 ```bash
-completion_dir="${BASH_COMPLETION_USER_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/bash-completion}/completions"
+completion_dir="${BASH_COMPLETION_USER_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/bash-completion/completions}"
 mkdir -p "$completion_dir"
 weoa-cli completion bash > "$completion_dir/weoa-cli"
 ```
